@@ -1,1 +1,1 @@
-This is some other page that [links]()
+This is some other page that [links](https://github.com/llamahunter/test-public-repo/wiki)
